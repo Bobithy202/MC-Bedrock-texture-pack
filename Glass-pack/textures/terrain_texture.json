@@ -1,0 +1,58 @@
+{
+  "texture_data": {
+    "glass": {
+      "textures": "textures/blocks/glass"
+    },
+    "glass_black": {
+      "textures": "textures/blocks/glass_black"
+    },
+    "glass_blue": {
+      "textures": "textures/blocks/glass_blue"
+    },
+    "glass_brown": {
+      "textures": "textures/blocks/glass_brown"
+    },
+    "glass_cyan": {
+      "textures": "textures/blocks/glass_cyan"
+    },
+    "glass_gray": {
+      "textures": "textures/blocks/glass_gray"
+    },
+    "glass_green": {
+      "textures": "textures/blocks/glass_green"
+    },
+    "glass_light_blue": {
+      "textures": "textures/blocks/glass_light_blue"
+    },
+    "glass_lime": {
+      "textures": "textures/blocks/glass_lime"
+    },
+    "tinted_glass": {
+      "textures": "textures/blocks/tinted_glass"
+    },
+    "glass_magenta": {
+      "textures": "textures/blocks/glass_magenta"
+    },
+    "glass_orange": {
+      "textures": "textures/blocks/glass_orange"
+    },
+    "glass_pink": {
+      "textures": "textures/blocks/glass_pink"
+    },
+    "glass_purple": {
+      "textures": "textures/blocks/glass_purple"
+    },
+    "glass_red": {
+      "textures": "textures/blocks/glass_red"
+    },
+    "glass_silver": {
+      "textures": "textures/blocks/glass_silver"
+    },
+    "glass_white": {
+      "textures": "textures/blocks/glass_white"
+    },
+    "glass_yellow": {
+      "textures": "textures/blocks/glass_yellow"
+    }
+  }
+}
